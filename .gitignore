@@ -1,0 +1,8 @@
+event_output.json
+*.png
+*.jpg
+*.jpeg
+*.webp
+.env
+__pycache__/
+*.pyc
